@@ -1,69 +1,36 @@
-# 👋 Hi there! I'm Sarah Silva
-
-<a href="https://www.linkedin.com/in/sarahribeirodasilva/"><img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:ribeiro.sarah0912@gmail.com"><img src="https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-
-I am a Junior Software Engineer from Brazil and a Software Engineering student at FIAP. With a strong passion for backend development using the Java ecosystem, I am actively seeking an **international career opportunity** where I can apply my skills to build scalable and high-impact software solutions.
-
-In my current role as a Junior Systems Analyst at SManager, I have gained hands-on experience with the Red Hat OpenShift Container Platform, configuring critical tools like AMQ Broker and Red Hat Data Grid in production environments. I also have solid experience with the Liferay DXP platform, where I've contributed to large-scale enterprise projects and honed my ability to solve complex technical challenges independently.
-
----
-
-## 🚀 Core Competencies & Tools
-
-<table>
-  <tr>
-    <td align="center" width="96">
-      <a href="#-core-competencies--tools">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original-wordmark.svg" width="48" height="48" alt="Java" />
-      </a>
-      <br>Java
-    </td>
-    <td align="center" width="96">
-      <a href="#-core-competencies--tools">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original-wordmark.svg" width="48" height="48" alt="Spring Boot" />
-      </a>
-      <br>Spring Boot
-    </td>
-    <td align="center" width="96">
-      <a href="#-core-competencies--tools">
-        <img src="https://avatars.githubusercontent.com/u/131436?s=280&v=4" width="48" height="48" alt="Liferay DXP" />
-      </a>
-      <br>Liferay DXP
-    </td>
-     <td align="center" width="96">
-      <a href="#-core-competencies--tools">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original-wordmark.svg" width="48" height="48" alt="ReactJS" />
-      </a>
-      <br>ReactJS
-    </td>
-    <td align="center" width="96">
-      <a href="#-core-competencies--tools">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg" width="48" height="48" alt="SQL" />
-      </a>
-      <br>SQL
-    </td>
-    <td align="center" width="96">
-      <a href="#-core-competencies--tools">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redhat/redhat-original-wordmark.svg" width="48" height="48" alt="Red Hat" />
-      </a>
-      <br>Red Hat
-    </td>
-    <td align="center" width="96">
-      <a href="#-core-competencies--tools">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original-wordmark.svg" width="48" height="48" alt="Git" />
-      </a>
-      <br>Git
-    </td>
-  </tr>
-</table>
-
----
-
-## 🌱 Currently Learning & Focusing On
-
-* **Deepening my knowledge of Microservices Architecture:** Studying design patterns and communication strategies for distributed systems with Spring Boot.
-* **Cloud & DevOps:** Enhancing my skills in CI/CD practices and containerized application management with OpenShift.
-* **Data Science:** I hold certifications in Data Analysis and Visualization with Python and continue to explore this field to complement my software engineering background.
-
-📫 Feel free to reach out! I'm always open to connecting and building something amazing together.
+# Hi, I'm Sarah 👋
+ 
+**Full-stack software engineer** in São Paulo, Brazil — Java/Spring Boot on the backend, React on the frontend, and comfortable going down to infrastructure and production logs when something breaks.
+ 
+- 🏛️ I build and run large web platforms used by citizens and public servants (public prosecutor's office and municipal governments in Brazil), mostly on **Liferay DXP/CE** and **Liferay Cloud**.
+- 🔧 Day to day: backend modules, frontend pages, approval workflows, RBAC, REST integrations, document management, and production troubleshooting through log analysis and Groovy scripts.
+- 🚀 Co-founding **[Corlix Hub](#)** — a SaaS intranet for companies with 10–250 employees: digital payslips, official announcements and an org chart, all from one employee directory. *Spring Boot · React · PostgreSQL.* Currently validating with SME managers and looking for our first pilot companies.
+- 🌍 Open to full-stack and backend roles at startups — remote or with relocation.
+ 
+## Tech I work with
+ 
+**Backend:** Java · Spring Boot · REST APIs · JAX-RS · Groovy
+**Frontend:** React · JavaScript · TypeScript · FreeMarker
+**Data:** PostgreSQL · MySQL · MongoDB · Elasticsearch
+**Infra:** Docker · OpenShift · Kubernetes · Liferay Cloud · Oracle Cloud (OCI) · Git
+ 
+## Featured projects
+ 
+| Project | What it is | Stack |
+|---|---|---|
+| [fila-zero-ubs](https://github.com/SarahRSilva/fila-zero-ubs) | Forecasts demand at public health clinics (UBS) by shift and pre-screens patients through chat — FIAP Global Solution 2026/2 | Python · Jupyter |
+| [agro-monitor](https://github.com/SarahRSilva/agro-monitor) | Agricultural IoT monitoring platform — FIAP group project | Python |
+| [gradebook-workspace-7.3](https://github.com/SarahRSilva/gradebook-workspace-7.3) | Assignments and submissions system for teachers and students, built as Liferay modules | Java · Liferay · Service Builder |
+| [NLW-IA](https://github.com/SarahRSilva/NLW-IA) | Upload a video and get AI-generated titles and descriptions | Node.js · TypeScript · React · Prisma |
+| [voll-med-api](https://github.com/SarahRSilva/voll-med-api) | Medical clinic REST API with authentication | Java · Spring Boot · Spring Security · JPA |
+ 
+<!-- When the flagship project is live, add it as the FIRST row of this table and pin it first. -->
+ 
+## Certifications
+ 
+Salesforce Certified MuleSoft Developer · MuleSoft Integration Foundations · Red Hat Delivery Specialist (Quarkus & OpenShift) · Liferay — Building Enterprise Websites
+ 
+## Let's talk
+ 
+[LinkedIn](https://www.linkedin.com/in/sarahribeirodasilva) · ribeirosarah0912@gmail.com
+ 
